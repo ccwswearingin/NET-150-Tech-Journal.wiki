@@ -1,2 +1,2 @@
-# Will's Tech Journal
+# Will's NET-150 Tech Journal
 [[Lab Overviews]]
