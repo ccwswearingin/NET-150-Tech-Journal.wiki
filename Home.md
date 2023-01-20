@@ -1,2 +1,3 @@
 # Will's NET-150 Tech Journal
-[[Lab Overviews]]
+## Lab Notes
+[[Lab 1-1]]
