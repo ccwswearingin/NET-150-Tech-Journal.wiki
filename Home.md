@@ -1,4 +1,4 @@
 # Will's NET-150 Tech Journal
 ## Lab Notes
-[[Lab 1.1]]
+[[Lab 1.1]] <br/>
 [[Lab 2.1    Intro to Packet Tracer and Deploying/Pinging Devices]]
