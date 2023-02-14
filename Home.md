@@ -2,5 +2,5 @@
 ## Lab Notes
 [[Lab 1.1]] <br/>
 [[Lab 2.1    Intro to Packet Tracer and Deploying/Pinging Devices]] <br/>
-[[Lab 2.2 Observing LAN Activity]]
+[[Lab 2.2 Observing LAN Activity]] <br/>
 [[Lab 4.1 Observing ARP in Packet Tracer]]
