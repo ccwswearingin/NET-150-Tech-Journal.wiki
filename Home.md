@@ -3,4 +3,5 @@
 [[Lab 1.1]] <br/>
 [[Lab 2.1    Intro to Packet Tracer and Deploying/Pinging Devices]] <br/>
 [[Lab 2.2 Observing LAN Activity]] <br/>
-[[Lab 4.1 Observing ARP in Packet Tracer]]
+[[Lab 4.1 Observing ARP in Packet Tracer]] <br/>
+[[Lab 4.2 Simple Routing Lab]]
