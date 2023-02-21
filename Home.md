@@ -6,3 +6,4 @@
 [[Lab 4.1 Observing ARP in Packet Tracer]] <br/>
 [[Lab 4.2 Simple Routing Lab]] <br/>
 [[Lab 4.3 Simple 2 Network Packet Tracer Lab]] <br/>
+[[Lab 5.1 Routing Lab]] <br/>
