@@ -7,3 +7,4 @@
 [[Lab 4.2 Simple Routing Lab]] <br/>
 [[Lab 4.3 Simple 2 Network Packet Tracer Lab]] <br/>
 [[Lab 5.1 Routing Lab]] <br/>
+[[Lab 10.1 RIP]] <br/>
