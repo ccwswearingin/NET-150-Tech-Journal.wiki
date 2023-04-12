@@ -8,3 +8,4 @@
 [[Lab 4.3 Simple 2 Network Packet Tracer Lab]] <br/>
 [[Lab 5.1 Routing Lab]] <br/>
 [[Lab 10.1 RIP]] <br/>
+[[Lab 11.1 VLANs in Packet Tracer]] <br/>
